@@ -1,4 +1,3 @@
-# leetcode-contributions
 # LeetCode Solutions
 
 Welcome to my **LeetCode Solutions** repository!
