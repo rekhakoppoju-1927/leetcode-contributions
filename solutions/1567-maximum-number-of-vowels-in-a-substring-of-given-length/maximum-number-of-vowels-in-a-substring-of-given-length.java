@@ -11,25 +11,17 @@ class Solution {
         }
         maxCount = count;
         for (int right = k; right < s.length(); right++) {
-
-            // Remove outgoing character
             if (isVowel(s.charAt(left))) {
                 count--;
             }
-
             left++;
-
-            // Add incoming character
             if (isVowel(s.charAt(right))) {
                 count++;
             }
-
             maxCount = Math.max(maxCount, count);
         }
-
         return maxCount;
     }
-
     public boolean isVowel(char ch) {
         return ch == 'a' || ch == 'e' || ch == 'i'
             || ch == 'o' || ch == 'u';
